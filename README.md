@@ -2,6 +2,20 @@
 
 Skill para Claude que conduz análise heurística de interfaces com as 10 heurísticas de Nielsen e os critérios WCAG 2.2 nível AA, classifica cada achado na escala de gravidade de 0 a 4 e entrega o resultado no formato do modelo de Avaliação Heurística no Figma.
 
+## Antes de começar, o que você precisa ter
+
+A skill foi feita para trabalhar com um modelo de relatório no Figma. Ela não cria esse modelo, ela preenche o seu.
+
+O modelo precisa ter uma seção que se repita a cada tela avaliada, com quatro elementos: um campo para o nome da tela, um espaço para o print da interface, uma lista de cards onde entra um achado por vez, e um marcador de gravidade com cinco variações, de 0 a 4. É o formato descrito em `references/modelo-figma.md`, que você pode reproduzir no seu próprio arquivo.
+
+Para que a skill escreva no arquivo, também é preciso que o conector do Figma esteja ativo e que você tenha o link do arquivo.
+
+### E se você não tiver o modelo
+
+A skill continua útil. Os cinco primeiros passos, que são a análise em si, rodam normalmente e terminam na tabela de achados, com tela, heurística violada, gravidade, evidência e impacto de cada problema. O que fica de fora é só a montagem automática no Figma, no passo 6.
+
+Em outras palavras: sem o modelo, você recebe a análise pronta e monta o documento à mão, no formato que preferir.
+
 ## O que ela faz
 
 Dado um conjunto de prints de tela ou um arquivo Figma, a skill percorre um fluxo de sete passos: confirma o escopo, reúne as entradas, aplica as heurísticas uma a uma, passa os critérios de acessibilidade, monta a tabela de achados para revisão, escreve as seções no arquivo do Figma e fecha com o relatório consolidado.
@@ -60,12 +74,6 @@ Classificacao: texto normal (14px)
 O script implementa a fórmula de luminância relativa da especificação e considera texto grande a partir de 24px, ou 18.66px em negrito. Ele existe porque a skill proíbe afirmar que o contraste reprovou sem medir: sem valores de cor, o item é registrado como pendente de verificação, nunca como violação.
 
 Requer apenas Python 3, sem dependências externas.
-
-## Pré-requisitos
-
-A skill escreve no seu arquivo de modelo no Figma, que precisa conter o frame `Seção` com os componentes `Gravidade`, de variantes 0 a 4, e `Card`, com variante por heurística. Sem o arquivo, os passos 1 a 5 funcionam normalmente e a entrega para na tabela de achados.
-
-Para a escrita no Figma, é necessário o conector do Figma ativo e o link do arquivo com `node-id`.
 
 ## Limites assumidos
 
