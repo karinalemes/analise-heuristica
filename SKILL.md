@@ -4,6 +4,17 @@ description: Conduz análise heurística de interfaces com as 10 heurísticas de
   Use ao avaliar prints de tela, protótipos ou arquivos Figma.
 ---
 
+<!--
+  Skill de Análise Heurística
+  Copyright (c) 2026 Karina Lemes Gonçalves da Silva
+  Licenciado sob a licença MIT — veja o arquivo LICENSE do repositório.
+-->
+
+> Criado por **Karina Lemes Gonçalves da Silva**. Licenciado sob MIT. Ao usar ou
+> adaptar esta skill ou o modelo do Figma, mantenha o crédito de autoria.
+> Este crédito é da skill, não da avaliação: a regra 11 continua valendo, e o
+> campo de avaliadores só recebe os nomes que a pessoa informar.
+
 # Análise heurística
 
 Avaliar uma interface contra as 10 heurísticas de Nielsen e os critérios WCAG 2.2 nível AA, classificar cada achado por gravidade e entregar o resultado no formato do modelo de Avaliação Heurística no Figma.
