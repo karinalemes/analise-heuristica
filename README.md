@@ -12,9 +12,8 @@ Use em prints de tela, protótipos ou arquivos do Figma.
 
 Criado por **Karina Lemes Gonçalves da Silva**.
 
-- Portfólio: https://SEU-USUARIO.github.io
-- GitHub: https://github.com/SEU-USUARIO
-- LinkedIn: https://linkedin.com/in/SEU-PERFIL
+- Portfólio: https://karinalemes.github.io/
+- LinkedIn: https://www.linkedin.com/in/karinaa-silva/
 
 Se você usar esta skill, o modelo do Figma ou a escala de gravidade em um
 trabalho, apresentação, artigo ou produto, cite a autoria e inclua o link deste
