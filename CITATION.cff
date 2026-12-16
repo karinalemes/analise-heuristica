@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: Skill de Análise Heurística
+message: Se você usar esta skill, por favor cite a autoria conforme abaixo.
+type: software
+authors:
+  - family-names: Lemes Gonçalves da Silva
+    given-names: Karina
+repository-code: 'https://github.com/SEU-USUARIO/SEU-REPOSITORIO'
+url: 'https://github.com/SEU-USUARIO/SEU-REPOSITORIO'
+abstract: >-
+  Análise heurística de interfaces com as 10 heurísticas de Nielsen e os
+  critérios da WCAG 2.2 AA, com classificação de gravidade de 0 a 4 e saída no
+  formato do modelo de Avaliação Heurística no Figma.
+keywords:
+  - ux
+  - usabilidade
+  - analise-heuristica
+  - heuristicas-de-nielsen
+  - wcag
+  - acessibilidade
+license: MIT
